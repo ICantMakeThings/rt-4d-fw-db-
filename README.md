@@ -13,7 +13,7 @@ I also have a [Post on my website](https://icmt.cc/p/comparing-the-dm-1701-with-
 - **DMR Firmware:** [Download Link](https://cdn.shopify.com/s/files/1/0564/8855/8800/files/RT-4D_20250916_b65502d3-a976-4ad1-a66a-257663f37dba.zip?v=1758015875)  
 - **CPS (Radio Programming Software):** [Download Link](https://cdn.shopify.com/s/files/1/0564/8855/8800/files/RT-4D_CPS_V1_24_250530.zip?v=1748596537)
 - **Raftel Site:** [Here](https://www.radtels.com/pages/software-download)
-*I will have the exe's here aswell, in case...*
+*I will have the exe's [here](https://github.com/ICantMakeThings/rt-4d-fw-db-/releases/tag/aaaaa) aswell, in case...*
 
 ## Disclaimer
 
